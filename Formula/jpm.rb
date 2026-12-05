@@ -1,9 +1,9 @@
 class Jpm < Formula
   desc "Manage Java and Spring Boot projects from the terminal"
   homepage "https://github.com/CoderSerio/java-npm"
-  url "https://github.com/CoderSerio/java-npm/releases/download/v0.1.0-alpha.0/jpm-0.1.0-alpha.0-homebrew.tar.gz"
-  version "0.1.0-alpha.0"
-  sha256 "1ccacebea47d8a80221c32ef8ed8a2d40abdddefb749ed1c6dcc6c1d9fac5606"
+  url "https://github.com/CoderSerio/java-npm/releases/download/v0.1.0-alpha.2/jpm-0.1.0-alpha.2-homebrew.tar.gz"
+  version "0.1.0-alpha.2"
+  sha256 "e8bd1fd3942652ecbe0bdf8fcdb132378d93036cecdf651bae0c38803740ba3b"
   license "MIT"
 
   depends_on "node@22"
