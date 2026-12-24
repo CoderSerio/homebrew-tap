@@ -1,0 +1,19 @@
+Formula/jpm.rb
+  s_052caf4b041ed1::t_184cb88c1b1b26 4-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "a7aa0fa9c43d25566ce329cb647f2a2f5d396ed0",
+  "prompts": {},
+  "sessions": {
+    "s_052caf4b041ed1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4bd5e5b7-1499-4af0-8ed2-e081a8db050f",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "CoderSerio <79406469+CoderSerio@users.noreply.github.com>"
+    }
+  }
+}
